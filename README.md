@@ -1,5 +1,6 @@
 # Boost X Daily — four replies to make.fun posts
 
+[![make.fun](https://make.fun/badge/boost-x-daily-20261224-2000.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000)
 [![rank](https://make.fun/badge/boost-x-daily-20261224-2000/qzyyzy/makefun-boost-x-20261224/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard)
 [![reward](https://make.fun/badge/boost-x-daily-20261224-2000/qzyyzy/makefun-boost-x-20261224/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000)
 
